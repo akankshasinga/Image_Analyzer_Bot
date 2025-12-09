@@ -1,0 +1,39 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environments
+venv/
+env/
+.venv/
+
+# Streamlit files
+.streamlit/
+
+# Logs & Cache
+*.log
+*.cache
+.cache/
+logs/
+
+# Environment variables
+.env
+*.env
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Image files (optional: keep local images out of Git)
+Images/*.jpg
+Images/*.jpeg
+Images/*.png
+Images/*.gif
